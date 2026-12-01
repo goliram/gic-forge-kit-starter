@@ -1,0 +1,26 @@
+{
+  "$comment": "Values the template ships with and the files they appear in. scripts/init.mjs replaces them with your answers.",
+  "templateVersion": "0.1.0",
+  "current": {
+    "name": "gfk-starter",
+    "title": "GIC Forge Kit Starter",
+    "description": "Starter application built with GIC Forge Kit",
+    "prefix": "app",
+    "port": 8080,
+    "basePath": "/",
+    "instances": 2
+  },
+  "textFiles": [
+    "package.json",
+    "angular.json",
+    "ecosystem.config.cjs",
+    "server/package.json",
+    "src/index.html",
+    "src/app/core/app-info.ts",
+    "README.md",
+    "Jenkinsfile",
+    "sonar-project.properties",
+    ".github/workflows/ci.yml"
+  ],
+  "removeAfterInit": ["scripts/init.mjs", "scripts/init.config.json", "scripts/init.test.mjs"]
+}

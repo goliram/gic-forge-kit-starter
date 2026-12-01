@@ -1,0 +1,6 @@
+{
+  "name": "local",
+  "version": "dev",
+  "envName": "LOCAL",
+  "apiBaseUrl": "/api"
+}

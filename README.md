@@ -6,6 +6,14 @@ Angular 22 + **GIC Forge Kit** (`@gic-forge-kit/ngx`, `/styles`, `/js-utils`), s
 
 ## 1. Create your project
 
+Once the GIC Forge Kit packages are on the registry (JFrog), one command does everything below:
+
+```bash
+npm create @gic-forge-kit/app@latest my-app
+```
+
+Until then, or to do it by hand:
+
 ```bash
 git clone <this repo url> my-app
 cd my-app

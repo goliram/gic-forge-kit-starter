@@ -8,7 +8,7 @@ import { join, resolve } from 'node:path';
 import { execSync } from 'node:child_process';
 
 const src = resolve(process.argv[2] ?? '../gic-forge-kit/dist-packages');
-const tarballs = existsSync(src) ? readdirSync(src).filter((f) => /^gic-forge-kit-.*\.tgz$/.test(f)) : [];
+const tarballs = existsSync(src) ? readdirSync(src).filter((f) => /^gic-forge-kit-(styles|js-utils|ngx)-.*\.tgz$/.test(f)) : [];
 if (!tarballs.length) {
   console.error(`✖ no gic-forge-kit-*.tgz files in ${src}. Pack the monorepo first (see the comment at the top of this script).`);
   process.exit(1);

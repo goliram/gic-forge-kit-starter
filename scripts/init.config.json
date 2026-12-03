@@ -22,5 +22,5 @@
     "sonar-project.properties",
     ".github/workflows/ci.yml"
   ],
-  "removeAfterInit": ["scripts/init.mjs", "scripts/init.config.json", "scripts/init.test.mjs"]
+  "removeAfterInit": ["scripts/init.mjs", "scripts/init.config.json", "scripts/init.test.mjs", "CLAUDE.md"]
 }
